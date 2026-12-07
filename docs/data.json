@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T23:29:14.746662+00:00",
+  "updated_utc": "2026-12-07T04:26:10.694552+00:00",
   "directions": [
     {
       "from": "MJI",
@@ -7,17 +7,6 @@
       "alert": true,
       "failed": false,
       "flights": [
-        {
-          "flight": "BM0526",
-          "departure": "2026-12-06 12:00",
-          "seats": 47,
-          "classes": {
-            "C": 0,
-            "Y": 20,
-            "R": 27,
-            "T": 32
-          }
-        },
         {
           "flight": "BM0526",
           "departure": "2026-12-11 09:00",
@@ -61,6 +50,17 @@
             "R": 16,
             "T": 5
           }
+        },
+        {
+          "flight": "BM0526",
+          "departure": "2026-12-25 09:00",
+          "seats": 90,
+          "classes": {
+            "C": 8,
+            "Y": 70,
+            "R": 20,
+            "T": 9
+          }
         }
       ]
     },
@@ -70,17 +70,6 @@
       "alert": false,
       "failed": false,
       "flights": [
-        {
-          "flight": "BM0527",
-          "departure": "2026-12-06 14:20",
-          "seats": 27,
-          "classes": {
-            "C": 0,
-            "Y": 9,
-            "R": 18,
-            "T": 12
-          }
-        },
         {
           "flight": "BM0527",
           "departure": "2026-12-11 11:20",
@@ -122,6 +111,17 @@
             "C": 0,
             "Y": 44,
             "R": 0,
+            "T": 0
+          }
+        },
+        {
+          "flight": "BM0527",
+          "departure": "2026-12-25 11:20",
+          "seats": 85,
+          "classes": {
+            "C": 8,
+            "Y": 69,
+            "R": 16,
             "T": 0
           }
         }
