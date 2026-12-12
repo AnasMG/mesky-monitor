@@ -1,226 +1,6 @@
 [
   {
     "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-06 12:00",
-    "dir": "MJIMXP",
-    "cls": "C",
-    "from": 0,
-    "to": 2,
-    "delta": 2
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-06 12:00",
-    "dir": "MJIMXP",
-    "cls": "Y",
-    "from": 21,
-    "to": 20,
-    "delta": -1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-06 12:00",
-    "dir": "MJIMXP",
-    "cls": "T",
-    "from": 34,
-    "to": 31,
-    "delta": -3
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-11 09:00",
-    "dir": "MJIMXP",
-    "cls": "C",
-    "from": 8,
-    "to": 9,
-    "delta": 1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-11 09:00",
-    "dir": "MJIMXP",
-    "cls": "Y",
-    "from": 61,
-    "to": 41,
-    "delta": -20
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-11 09:00",
-    "dir": "MJIMXP",
-    "cls": "T",
-    "from": 3,
-    "to": 33,
-    "delta": 30
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-13 12:00",
-    "dir": "MJIMXP",
-    "cls": "Y",
-    "from": 58,
-    "to": 48,
-    "delta": -10
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-13 12:00",
-    "dir": "MJIMXP",
-    "cls": "T",
-    "from": 5,
-    "to": 22,
-    "delta": 17
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0526",
-    "departure": "2026-12-20 12:00",
-    "dir": "MJIMXP",
-    "cls": "T",
-    "from": 6,
-    "to": 5,
-    "delta": -1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-06 14:20",
-    "dir": "MXPMJI",
-    "cls": "Y",
-    "from": 21,
-    "to": 10,
-    "delta": -11
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-06 14:20",
-    "dir": "MXPMJI",
-    "cls": "T",
-    "from": 3,
-    "to": 12,
-    "delta": 9
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-11 11:20",
-    "dir": "MXPMJI",
-    "cls": "C",
-    "from": 3,
-    "to": 4,
-    "delta": 1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-11 11:20",
-    "dir": "MXPMJI",
-    "cls": "Y",
-    "from": 68,
-    "to": 48,
-    "delta": -20
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-11 11:20",
-    "dir": "MXPMJI",
-    "cls": "T",
-    "from": 6,
-    "to": 36,
-    "delta": 30
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-13 14:20",
-    "dir": "MXPMJI",
-    "cls": "Y",
-    "from": 67,
-    "to": 57,
-    "delta": -10
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-13 14:20",
-    "dir": "MXPMJI",
-    "cls": "R",
-    "from": 14,
-    "to": 12,
-    "delta": -2
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-13 14:20",
-    "dir": "MXPMJI",
-    "cls": "T",
-    "from": 0,
-    "to": 20,
-    "delta": 20
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-18 11:20",
-    "dir": "MXPMJI",
-    "cls": "Y",
-    "from": 61,
-    "to": 57,
-    "delta": -4
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0527",
-    "departure": "2026-12-18 11:20",
-    "dir": "MXPMJI",
-    "cls": "R",
-    "from": 1,
-    "to": 0,
-    "delta": -1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0592",
-    "departure": "2026-12-12 15:40",
-    "dir": "MJICDG",
-    "cls": "R",
-    "from": 30,
-    "to": 29,
-    "delta": -1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0592",
-    "departure": "2026-12-12 15:40",
-    "dir": "MJICDG",
-    "cls": "T",
-    "from": 49,
-    "to": 48,
-    "delta": -1
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
-    "flight": "BM0592",
-    "departure": "2026-12-19 15:40",
-    "dir": "MJICDG",
-    "cls": "T",
-    "from": 45,
-    "to": 43,
-    "delta": -2
-  },
-  {
-    "ts": "2026-12-05T18:31:20+00:00",
     "flight": "BM0591",
     "departure": "2026-12-05 18:45",
     "dir": "CDGMJI",
@@ -1997,6 +1777,226 @@
     "cls": "Y",
     "from": 60,
     "to": 59,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-13 12:00",
+    "dir": "MJIMXP",
+    "cls": "R",
+    "from": 20,
+    "to": 19,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-20 12:00",
+    "dir": "MJIMXP",
+    "cls": "C",
+    "from": 5,
+    "to": 4,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-20 12:00",
+    "dir": "MJIMXP",
+    "cls": "R",
+    "from": 16,
+    "to": 15,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-20 12:00",
+    "dir": "MJIMXP",
+    "cls": "T",
+    "from": 33,
+    "to": 32,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-27 12:00",
+    "dir": "MJIMXP",
+    "cls": "C",
+    "from": 0,
+    "to": 2,
+    "delta": 2
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-27 12:00",
+    "dir": "MJIMXP",
+    "cls": "Y",
+    "from": 0,
+    "to": 54,
+    "delta": 54
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-27 12:00",
+    "dir": "MJIMXP",
+    "cls": "R",
+    "from": 0,
+    "to": 18,
+    "delta": 18
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0526",
+    "departure": "2026-12-27 12:00",
+    "dir": "MJIMXP",
+    "cls": "T",
+    "from": 0,
+    "to": 24,
+    "delta": 24
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-13 14:20",
+    "dir": "MXPMJI",
+    "cls": "T",
+    "from": 2,
+    "to": 0,
+    "delta": -2
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-20 14:20",
+    "dir": "MXPMJI",
+    "cls": "Y",
+    "from": 35,
+    "to": 36,
+    "delta": 1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-25 11:20",
+    "dir": "MXPMJI",
+    "cls": "C",
+    "from": 8,
+    "to": 7,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-25 11:20",
+    "dir": "MXPMJI",
+    "cls": "R",
+    "from": 16,
+    "to": 15,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-25 11:20",
+    "dir": "MXPMJI",
+    "cls": "T",
+    "from": 5,
+    "to": 4,
+    "delta": -1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-27 14:20",
+    "dir": "MXPMJI",
+    "cls": "C",
+    "from": 0,
+    "to": 3,
+    "delta": 3
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-27 14:20",
+    "dir": "MXPMJI",
+    "cls": "Y",
+    "from": 0,
+    "to": 62,
+    "delta": 62
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-27 14:20",
+    "dir": "MXPMJI",
+    "cls": "R",
+    "from": 0,
+    "to": 7,
+    "delta": 7
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0527",
+    "departure": "2026-12-27 14:20",
+    "dir": "MXPMJI",
+    "cls": "T",
+    "from": 0,
+    "to": 1,
+    "delta": 1
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0592",
+    "departure": "2026-12-12 15:40",
+    "dir": "MJICDG",
+    "cls": "C",
+    "from": 0,
+    "to": 4,
+    "delta": 4
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0592",
+    "departure": "2026-12-12 15:40",
+    "dir": "MJICDG",
+    "cls": "T",
+    "from": 43,
+    "to": 38,
+    "delta": -5
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0591",
+    "departure": "2026-12-12 18:45",
+    "dir": "CDGMJI",
+    "cls": "T",
+    "from": 22,
+    "to": 18,
+    "delta": -4
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0591",
+    "departure": "2026-12-19 18:45",
+    "dir": "CDGMJI",
+    "cls": "R",
+    "from": 28,
+    "to": 24,
+    "delta": -4
+  },
+  {
+    "ts": "2026-12-12T03:58:05+00:00",
+    "flight": "BM0591",
+    "departure": "2026-12-26 18:45",
+    "dir": "CDGMJI",
+    "cls": "T",
+    "from": 33,
+    "to": 32,
     "delta": -1
   }
 ]
