@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19T22:24:28.509901+00:00",
+  "updated_utc": "2026-12-20T01:14:07.792340+00:00",
   "directions": [
     {
       "from": "MJI",
@@ -15,7 +15,7 @@
             "C": 3,
             "Y": 18,
             "R": 15,
-            "T": 25
+            "T": 24
           }
         },
         {
@@ -54,11 +54,11 @@
         {
           "flight": "BM0526",
           "departure": "2027-01-03 12:00",
-          "seats": 66,
+          "seats": 65,
           "classes": {
             "C": 0,
             "Y": 53,
-            "R": 13,
+            "R": 12,
             "T": 0
           }
         }
@@ -135,17 +135,6 @@
       "flights": [
         {
           "flight": "BM0592",
-          "departure": "2026-12-19 15:40",
-          "seats": 70,
-          "classes": {
-            "C": 12,
-            "Y": 40,
-            "R": 30,
-            "T": 33
-          }
-        },
-        {
-          "flight": "BM0592",
           "departure": "2026-12-26 15:40",
           "seats": 69,
           "classes": {
@@ -196,17 +185,6 @@
       "alert": false,
       "failed": false,
       "flights": [
-        {
-          "flight": "BM0591",
-          "departure": "2026-12-19 18:45",
-          "seats": 18,
-          "classes": {
-            "C": 2,
-            "Y": 3,
-            "R": 15,
-            "T": 0
-          }
-        },
         {
           "flight": "BM0591",
           "departure": "2026-12-26 18:45",
