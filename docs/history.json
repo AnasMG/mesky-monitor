@@ -4,26 +4,6 @@
     "flight": "BM0592",
     "departure": "2027-01-16 15:40",
     "dir": "MJICDG",
-    "cls": "C",
-    "from": 0,
-    "to": 8,
-    "delta": 8
-  },
-  {
-    "ts": "2026-12-17T02:55:47+00:00",
-    "flight": "BM0592",
-    "departure": "2027-01-16 15:40",
-    "dir": "MJICDG",
-    "cls": "Y",
-    "from": 0,
-    "to": 60,
-    "delta": 60
-  },
-  {
-    "ts": "2026-12-17T02:55:47+00:00",
-    "flight": "BM0592",
-    "departure": "2027-01-16 15:40",
-    "dir": "MJICDG",
     "cls": "R",
     "from": 0,
     "to": 30,
@@ -1998,5 +1978,25 @@
     "from": 0,
     "to": 1,
     "delta": 1
+  },
+  {
+    "ts": "2026-12-22T03:24:38+00:00",
+    "flight": "BM0591",
+    "departure": "2027-01-02 18:45",
+    "dir": "CDGMJI",
+    "cls": "R",
+    "from": 36,
+    "to": 38,
+    "delta": 2
+  },
+  {
+    "ts": "2026-12-22T03:24:38+00:00",
+    "flight": "BM0591",
+    "departure": "2027-01-02 18:45",
+    "dir": "CDGMJI",
+    "cls": "T",
+    "from": 1,
+    "to": 0,
+    "delta": -1
   }
 ]
